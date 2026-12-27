@@ -1,0 +1,9 @@
+# Rules come from the shared configuration; only this project's paths are here.
+# See ../SwiftLintConfig/README.md.
+parent_config: ../SwiftLintConfig/.swiftlint.yml
+
+included:
+  - Sources
+
+excluded:
+  - .build
